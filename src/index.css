@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply antialiased bg-white dark:bg-gray-900 text-gray-900 dark:text-white;
+  }
+
+  /* Simple scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-gray-100 dark:bg-gray-800;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-blue-600 rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-blue-700;
+  }
+}
+
+@layer components {
+  /* Simple Button */
+  .btn-primary {
+    @apply bg-blue-600 text-white px-6 py-2 rounded-lg font-medium 
+           hover:bg-blue-700 transition-colors;
+  }
+  
+  .btn-outline {
+    @apply border-2 border-blue-600 text-blue-600 px-6 py-2 rounded-lg font-medium 
+           hover:bg-blue-600 hover:text-white transition-colors;
+  }
+  
+  /* Simple Card */
+  .card {
+    @apply bg-white dark:bg-gray-800 rounded-lg shadow-md p-6 
+           hover:shadow-lg transition-shadow;
+  }
+  
+  /* Simple Input */
+  .input {
+    @apply w-full px-4 py-2 rounded-lg border border-gray-300 dark:border-gray-600 
+           bg-white dark:bg-gray-700 text-gray-900 dark:text-white
+           focus:outline-none focus:ring-2 focus:ring-blue-500;
+  }
+  
+  /* Glass effect */
+  .glass-effect {
+    @apply backdrop-blur-md bg-white/70 dark:bg-gray-900/70;
+  }
+}
